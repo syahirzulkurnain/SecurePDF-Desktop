@@ -1,0 +1,36 @@
+# Local working folders (never published)
+.capture/
+_local/
+*.tmp
+
+# Installers and build output are attached to GitHub Releases, never committed
+*.msi
+*.wixpdb
+*.cab
+*.exe
+dist/
+
+# Signing material and secrets must never enter this repository
+*.pfx
+*.p12
+*.cer
+*.crt
+*.key
+*.pem
+*.snk
+.env
+.env.*
+settings.json
+defaults.json
+runtime.json
+
+# PDFs: only synthetic samples, and none are committed today
+*.pdf
+
+# OS and editor files
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.swp
