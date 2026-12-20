@@ -154,6 +154,6 @@ and the complete corresponding source code will be published with the installer.
 
 ## Developer
 
-**Muhammad Syahir Zulkurnain**: design, development, testing and packaging.
+**Syahir Zulkurnain**: design, development, testing and packaging.
 
-Copyright © 2026 Muhammad Syahir Zulkurnain.
+Copyright © 2026 Syahir Zulkurnain.
